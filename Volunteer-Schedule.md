@@ -6,7 +6,7 @@ David B: summary of papers on adversarial training (Goodfellow 2014b/c, Miyato 2
 
 ### January 12, Chapter 7: Regularization
 
-### January 19, Chapter 7: Regularization
+### January 19, Chapter 8: Optimization
 
 
 ## Past
