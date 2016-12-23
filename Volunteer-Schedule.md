@@ -8,9 +8,11 @@ David B: summary of papers on adversarial training (Goodfellow 2014b/c, Miyato 2
 
 ### January 19, Chapter 7: Regularization
 
+
 ## Past
 ### December 22, Chapter 6: Deep Feedforward Networks
 Mehrtash: universal approximation theorems
+
 Sam F: getting started with Keras
 
 
