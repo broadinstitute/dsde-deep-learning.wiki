@@ -6,6 +6,8 @@ David B: summary of papers on adversarial training (Goodfellow 2014b/c, Miyato 2
 
 David B: an extremely half-baked thought on why early stopping works.  1 minute to state, 5-10 minutes to argue about?
 
+David B: summary of papers on data augmentation for speech recognition
+
 ### January 12, Chapter 7: Regularization
 
 ### January 19, Chapter 8: Optimization
