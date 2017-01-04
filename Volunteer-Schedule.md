@@ -3,6 +3,7 @@ You can volunteer by editing the this page beneath the day you expect to be read
 ## Future
 ### January 5, Chapter 7: Regularization
 David B: summary of papers on adversarial training (Goodfellow 2014b/c, Miyato 2015).  20 minutes?
+
 David B: an extremely half-baked thought on why early stopping works.  1 minute to state, 5-10 minutes to argue about?
 
 ### January 12, Chapter 7: Regularization
