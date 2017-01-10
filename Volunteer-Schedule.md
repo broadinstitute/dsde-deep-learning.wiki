@@ -9,7 +9,7 @@ Umut: Generative adversarial networks
 David: Semi-supervised learning as data augmentation: Lee, "Pseudo-Label:  The Simple and Efficient Semi-Supervised LearningMethod for Deep Neural Networks."
 
 ### January 19, Chapter 8: Optimization
-
+Larson: SGD, Adam, BFGS
 
 ## Past
 ### January 5, Chapter 7: Regularization
