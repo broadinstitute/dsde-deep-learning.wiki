@@ -1,4 +1,4 @@
-You can volunteer by editing the this page beneath the day you expect to be ready.  Small contributions are highly encouraged.  Also, our ability to apply deep learning is not going to follow the same pace as our reading, nor will practical examples fit into any single chapter.  Therefore, things like IPython examples and brainstorming for our own projects belong any time.
+Volunteer by editing below.  Small contributions are highly encouraged, and don't take the topic of the week too seriously.
 
 ## Future
 
