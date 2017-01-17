@@ -6,6 +6,7 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 Larson: SGD and minibatch size, Adam, BFGS
 
 ### January 26, Chapter 8: Optimization
+Sam F: Intro to Keras Functional API
 
 ## Past
 ### January 12, Chapter 7: Regularization
