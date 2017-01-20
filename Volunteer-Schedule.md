@@ -2,13 +2,14 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 
-### January 19, Chapter 8: Optimization
-Larson: SGD and minibatch size, Adam, BFGS
-
 ### January 26, Chapter 8: Optimization
 Sam F: Intro to Keras Functional API
 
 ## Past
+
+### January 19, Chapter 8: Optimization
+Larson: Discussed two recent studies related to stochastic gradient descent 1) Li, 2014 on efficient minibatch stochastic optimization and 2) Kimgma and Ba, 2015 on the 'Adam' algorithm. Jon Bloom discussed geometric approaches to identifying and navigating critical points in high dimensional space. 
+
 ### January 12, Chapter 7: Regularization
 David: examples of data augmentation for speech recognition from: 1) Schluter and Grill, "Exploring Data Augmentation for Improved Singing Voice Detection"; 2) Ko et al, "Audio Augmentation for Speech Recognition"; Salomon and Bello, "Deep Convolutional Neural Networks and DataAugmentation for Environmental Sound Classification."
 
