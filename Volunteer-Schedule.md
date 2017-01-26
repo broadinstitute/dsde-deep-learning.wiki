@@ -3,6 +3,7 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 ## Future
 
 ### January 26, Chapter 8: Optimization
+Sam F: GPU Tasting Menu
 Sam F: Intro to Keras Functional API
 
 ## Past
