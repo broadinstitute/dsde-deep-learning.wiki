@@ -4,6 +4,7 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ### February 2, Chapter 8: Optimization
 (?) Jon: Continuation of cool math stuff
+
 David: Romero et al, FitNets
 
 ### February 9, Chapter 9: Convolutional Networks
