@@ -2,11 +2,20 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 
+### February 2, Chapter 8: Optimization
+(?) Jon: Continuation of cool math stuff
+David: Romero et al, FitNets
+
+### February 9, Chapter 9: Convolutional Networks
+
+### February 16, Chapter 9: Convolutional Networks
+
+
+## Past
+
 ### January 26, Chapter 8: Optimization
 Sam F: GPU Tasting Menu
 Sam F: Intro to Keras Functional API
-
-## Past
 
 ### January 19, Chapter 8: Optimization
 Larson: Discussed two recent studies related to stochastic gradient descent 1) Li, 2014 on efficient minibatch stochastic optimization and 2) Kimgma and Ba, 2015 on the 'Adam' algorithm. Jon Bloom discussed geometric approaches to identifying and navigating critical points in high dimensional space. 
