@@ -9,6 +9,8 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 Sam F: Old school convolution, MNIST CNNs
 
+### February 23, Chapter 9: Convolutional Networks
+David: Saxe et al "Random Weights and Unsupervised Feature Learning" -- the surprising observation that CNNs with random kernels don't perform much worse than CNNs with trained kernels.
 
 
 ## Past
