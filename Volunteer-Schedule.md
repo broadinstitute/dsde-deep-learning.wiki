@@ -7,7 +7,7 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 ### February 16, Chapter 9: Convolutional Networks
 (?) Jon: Continuation of cool math stuff
 
-Sam F: More Functional API examples, Old school convolution, MNIST CNNs
+Sam F: Old school convolution, MNIST CNNs
 
 
 
