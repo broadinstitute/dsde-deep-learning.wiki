@@ -2,17 +2,20 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 
-### February 2, Chapter 8: Optimization
-(?) Jon: Continuation of cool math stuff
 
-David: Romero et al, FitNets
-
-### February 9, Chapter 9: Convolutional Networks
 
 ### February 16, Chapter 9: Convolutional Networks
+(?) Jon: Continuation of cool math stuff
+Sam F: More Functional API examples, Old school convolution, MNIST CNNs
+
 
 
 ## Past
+
+### February 2, Chapter 8: Optimization
+David: Romero et al, FitNets
+
+### February 9, Chapter 9: Snow Day
 
 ### January 26, Chapter 8: Optimization
 Sam F: GPU Tasting Menu
@@ -35,5 +38,4 @@ Sam F: Keras notebook on chromatin state prediction with a 1D convolutional net
 Mehrtash: universal approximation theorems
 
 Sam F: getting started with Keras
-
 
