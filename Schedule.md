@@ -13,7 +13,7 @@ Sam F: Old school convolution, MNIST CNNs
 
 ## Past
 
-### February 9: Snow Day
+### February 9: Snow day
 
 ### February 2, Chapter 8: Optimization
 David: Romero et al, FitNets
