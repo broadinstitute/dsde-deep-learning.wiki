@@ -13,10 +13,10 @@ Sam F: Old school convolution, MNIST CNNs
 
 ## Past
 
+### February 9: Snow Day
+
 ### February 2, Chapter 8: Optimization
 David: Romero et al, FitNets
-
-### February 9, Chapter 9: Snow Day
 
 ### January 26, Chapter 8: Optimization
 Sam F: GPU Tasting Menu
