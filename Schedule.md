@@ -2,11 +2,14 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 
-### February 23, Chapter 9: Convolutional Networks
-David: Saxe et al "Random Weights and Unsupervised Feature Learning" -- the surprising observation that CNNs with random kernels don't perform much worse than CNNs with trained kernels.
+### March 2nd, Chapter 9: Convolutional Networks
+Sam F: CNNs in Keras, Deeper look at inception, vgg16, and resnet
 
 
 ## Past
+
+### February 23, Chapter 9: Convolutional Networks
+David: Saxe et al "Random Weights and Unsupervised Feature Learning" -- the surprising observation that CNNs with random kernels don't perform much worse than CNNs with trained kernels.
 
 ### February 16, Chapter 9: Convolutional Networks
 Sam F: Old school convolution, MNIST CNNs
@@ -37,4 +40,3 @@ Sam F: Keras notebook on chromatin state prediction with a 1D convolutional net
 Mehrtash: universal approximation theorems
 
 Sam F: getting started with Keras
-
