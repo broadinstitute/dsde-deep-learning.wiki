@@ -3,7 +3,7 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 ## Future
 
 ### March 2nd, Chapter 9: Convolutional Networks
-Sam F: CNNs in Keras, Deeper look at inception, vgg16, and resnet
+Sam F: More CNNs in Keras, Deeper look at inception, vgg16, and resnet
 
 
 ## Past
