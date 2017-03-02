@@ -2,11 +2,13 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 
-### March 2nd, Chapter 9: Convolutional Networks
-Sam F: More CNNs in Keras, Deeper look at inception, vgg16, and resnet
-
+### March 9, Chapter 9: Convolutional Networks
+Joe: Schreiber et al "Nucleotide sequence and DNaseI sensitivity are predictive of 3D chromatin architecture" (bioRxiv)
 
 ## Past
+
+### March 2nd, Chapter 9: Convolutional Networks
+Sam F: More CNNs in Keras, Deeper look at inception, vgg16, and resnet
 
 ### February 23, Chapter 9: Convolutional Networks
 David: Saxe et al "Random Weights and Unsupervised Feature Learning" -- the surprising observation that CNNs with random kernels don't perform much worse than CNNs with trained kernels.
