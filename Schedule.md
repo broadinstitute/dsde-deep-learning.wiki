@@ -2,11 +2,13 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 
-### March 16, Chapter 10: Recurrent Networks
-David: Basic RNN architectures and contrasting RNNs with HMMs
-
+### March 23, Chapter 10: Recurrent Networks
+Sam F: RNNs and their vanishing/ exploding gradients.  Video from the very funny Jurgen Schmidhuber. LSTMs and GRUs in keras
 
 ## Past
+
+### March 16, Chapter 10: Recurrent Networks
+David: Basic RNN architectures and contrasting RNNs with HMMs
 
 ### March 9, Chapter 9: Convolutional Networks
 Joe: Schreiber et al "Nucleotide sequence and DNaseI sensitivity are predictive of 3D chromatin architecture" (bioRxiv)
