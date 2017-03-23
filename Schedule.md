@@ -5,6 +5,9 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 ### March 23, Chapter 10: Recurrent Networks
 Sam F: RNNs and their vanishing/ exploding gradients.  Video from the very funny Jurgen Schmidhuber. LSTMs and GRUs in keras
 
+### March 30, Chapter 10: Recurrent Networks
+David: Thoughts on using deep learning in Mutect and soliciting your opinions.
+
 ## Past
 
 ### March 16, Chapter 10: Recurrent Networks
