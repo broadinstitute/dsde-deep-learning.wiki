@@ -2,10 +2,13 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 
-### March 30, Chapter 10: Recurrent Networks
-David: Brainstorming deep learning in Mutect.
+### April 6, Chapter 10: Recurrent Networks
+Sam F: GANs in Keras, software architecture for DL
 
 ## Past
+
+### March 30, Chapter 10: Recurrent Networks
+David: Brainstorming deep learning in Mutect.
 
 ### March 23, Chapter 10: Recurrent Networks
 Sam F: RNNs and their vanishing/ exploding gradients.  Video from the very funny Jurgen Schmidhuber. LSTMs and GRUs in keras
