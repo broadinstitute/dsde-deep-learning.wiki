@@ -2,10 +2,13 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 
-### April 6, Chapter 10: Recurrent Networks
-Sam F: GANs in Keras, software architecture for DL
+### April 13, Chapter 10: Recurrent Networks
+Umut: [Fiddle](https://github.com/ueser/FIDDLE)
 
 ## Past
+
+### April 6, Chapter 10: Recurrent Networks
+Sam F: GANs in Keras, software architecture for DL
 
 ### March 30, Chapter 10: Recurrent Networks
 David: Brainstorming deep learning in Mutect.
