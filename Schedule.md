@@ -3,7 +3,7 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 ## Future
 
 ### April 13, Chapter 10: Recurrent Networks
-Umut: [Fiddle](https://github.com/ueser/FIDDLE)
+Umut: [Fiddle](https://github.com/ueser/FIDDLE) and the [cyclic loss estimator](https://github.com/ueser/CyclicLossEstimator)
 
 ## Past
 
