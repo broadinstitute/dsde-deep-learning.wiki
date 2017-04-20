@@ -2,10 +2,14 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 
-### April 13, Chapter 10: Recurrent Networks
-Umut: [Fiddle](https://github.com/ueser/FIDDLE) and the [cyclic loss estimator](https://github.com/ueser/CyclicLossEstimator)
+### April 20, Chapter 10: Recurrent Networks
+David: TBD
+
 
 ## Past
+
+### April 13, Chapter 10: Recurrent Networks
+Umut: [Fiddle](https://github.com/ueser/FIDDLE) and the [cyclic loss estimator](https://github.com/ueser/CyclicLossEstimator)
 
 ### April 6, Chapter 10: Recurrent Networks
 Sam F: GANs in Keras, software architecture for DL
