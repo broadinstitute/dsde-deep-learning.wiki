@@ -3,7 +3,7 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 ## Future
 
 ### April 20, Chapter 10: Recurrent Networks
-David: TBD
+David: Either a paper on using RNNs to predict protein or miRNA binding affinity, maybe both papers.
 
 
 ## Past
