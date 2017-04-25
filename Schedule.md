@@ -2,7 +2,7 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 ### April 27, Chapter 10: 
-Ray Jones on [this paper](https://people.eecs.berkeley.edu/~brecht/papers/07.rah.rec.nips.pdf)
+Ray Jones on [this paper](https://people.eecs.berkeley.edu/~brecht/papers/07.rah.rec.nips.pdf), with roots in [this]  (https://people.eecs.berkeley.edu/~brecht/papers/08.rah.rec.nips.pdf)
 
 ## Past
 
