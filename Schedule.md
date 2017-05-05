@@ -1,10 +1,17 @@
 Volunteer by editing below.  Small contributions are highly encouraged, and don't take the topic of the week too seriously.
 
 ## Future
-### April 27, Chapter 10: 
-Ray Jones on [this paper](https://people.eecs.berkeley.edu/~brecht/papers/07.rah.rec.nips.pdf), with roots in [this one](https://people.eecs.berkeley.edu/~brecht/papers/08.rah.rec.nips.pdf).
+
+### May 11, Chapter 11: 
+Rudimentary plans for applying deep learning to BQSR.
+
+### May 4, Chapter 11: 
+Rudimentary plans for Steve's application of deep learning to SV breakpoints.
 
 ## Past
+
+### April 27, Chapter 10: 
+Ray Jones on [this paper](https://people.eecs.berkeley.edu/~brecht/papers/07.rah.rec.nips.pdf), with roots in [this one](https://people.eecs.berkeley.edu/~brecht/papers/08.rah.rec.nips.pdf).
 
 ### April 20, Chapter 10: Recurrent Networks
 David: Either a paper on using RNNs to predict protein or miRNA binding affinity, maybe both papers.
