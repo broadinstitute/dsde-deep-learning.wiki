@@ -2,13 +2,20 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 
+### May 18, Chapter 11: 
+We will brainstorm Mimoun's project for identifying cancer cells via imaging at the Cancer Cell Line Factory.
+
+### May 25, Chapter 11: 
+We will brainstorm some problems relating to Mutect 2.
+
+
+## Past
+
 ### May 11, Chapter 11: 
 Rudimentary plans for applying deep learning to BQSR.
 
 ### May 4, Chapter 11: 
 Rudimentary plans for Steve's application of deep learning to SV breakpoints.
-
-## Past
 
 ### April 27, Chapter 10: 
 Ray Jones on [this paper](https://people.eecs.berkeley.edu/~brecht/papers/07.rah.rec.nips.pdf), with roots in [this one](https://people.eecs.berkeley.edu/~brecht/papers/08.rah.rec.nips.pdf).
