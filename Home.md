@@ -12,7 +12,7 @@ Now create a virtual environment with conda (you can replace p2 with the name yo
 
 `conda create --name p2 python`
 
-Enter your newly created environment:
+Enter your newly created environment (once you have your environment setup this is the only command you will need to get everything loaded):
 
 `source activate p2`
 
