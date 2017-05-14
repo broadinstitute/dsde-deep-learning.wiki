@@ -5,10 +5,14 @@ Welcome to the dsde-deep-learning wiki!
 ### Setup keras for with Anaconda
 
 First grab the Anaconda dotkit:
+
 `use Anaconda`
 
 Now create a virtual environment with conda (you can replace p2 with the name you want-- it is good to be pithy with your environment name as you will have to type it every time you want to enter it):
+
 `conda create --name p2 python`
+
+Enter your newly created environment:
 
 `source activate p2`
 
