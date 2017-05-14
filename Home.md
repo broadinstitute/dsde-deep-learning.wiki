@@ -16,6 +16,8 @@ Enter your newly created environment:
 
 `source activate p2`
 
+Install all the packages you want! Press y at the prompts.
+
 `conda install keras`
 
 `conda install -c bioconda pyvcf=0.6.8.dev0`
