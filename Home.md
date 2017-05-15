@@ -29,3 +29,5 @@ Install all the packages you want! Press y at the prompts.
 `conda install matplotlib`
 
 `conda install scikit-learn`
+
+`conda install opencv`
