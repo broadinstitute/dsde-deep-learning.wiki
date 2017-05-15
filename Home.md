@@ -22,6 +22,8 @@ Install all the packages you want! Press y at the prompts.
 
 `conda install -c bioconda pyvcf=0.6.8.dev0`
 
+`conda install -c bioconda pysam`
+
 `conda install -c anaconda biopython=1.68`
 
 `conda install matplotlib`
