@@ -2,7 +2,7 @@ Welcome to the dsde-deep-learning wiki!
 
 
 
-### Setup keras for with Anaconda
+### Setup keras with Anaconda on GSA5
 
 First grab the Anaconda dotkit:
 
