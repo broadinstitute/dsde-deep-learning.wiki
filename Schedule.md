@@ -2,14 +2,13 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 
-### May 18, Chapter 11: 
-We will brainstorm Mimoun's project for identifying cancer cells via imaging at the Cancer Cell Line Factory.
-
 ### May 25, Chapter 11: 
 We will brainstorm some problems relating to Mutect 2.
 
-
 ## Past
+
+### May 18, Chapter 11: 
+We will brainstorm Mimoun's project for identifying cancer cells via imaging at the Cancer Cell Line Factory.
 
 ### May 11, Chapter 11: 
 Rudimentary plans for applying deep learning to BQSR.
