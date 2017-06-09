@@ -2,10 +2,20 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 
-### May 25, Chapter 11: 
-We will brainstorm some problems relating to Mutect 2.
+### June 15, Chapter 12:
+TBD
+
 
 ## Past
+
+### June 8, Chapter 12: 
+David B: Word embeddings: Bengio 2003, word2vec, and GloVe, plus the Devlin et al paper on translation.
+
+### June1:
+Sam F: visualizing layers.
+
+### May 25, Chapter 11: 
+We will brainstorm some problems relating to Mutect 2.
 
 ### May 18, Chapter 11: 
 We will brainstorm Mimoun's project for identifying cancer cells via imaging at the Cancer Cell Line Factory.
