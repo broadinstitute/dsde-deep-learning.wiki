@@ -3,7 +3,7 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 ## Future
 
 ### June 15, Chapter 12:
-David B: Attention Mechanisms
+David B: Joint learning of word embeddings in two languages
 
 
 ## Past
