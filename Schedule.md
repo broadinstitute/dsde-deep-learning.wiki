@@ -2,11 +2,13 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 
-### June 15, Chapter 12:
-David B: Joint learning of word embeddings in two languages
-
+### June 22, Chapter 12:
+Sam F: Gene2Vec
 
 ## Past
+
+### June 15, Chapter 12:
+David B: Joint learning of word embeddings in two languages
 
 ### June 8, Chapter 12: 
 David B: Word embeddings: Bengio 2003, word2vec, and GloVe, plus the Devlin et al paper on translation.
