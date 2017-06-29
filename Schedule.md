@@ -2,10 +2,13 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 
-### June 22, Chapter 12:
-Sam F: Gene2Vec
+### June 29, Chapter 13:
+David B: overview of a reasonable chunk of Chapter 13
 
 ## Past
+
+### June 22, Chapter 12:
+Sam F: Gene2Vec
 
 ### June 15, Chapter 12:
 David B: Joint learning of word embeddings in two languages
@@ -13,7 +16,7 @@ David B: Joint learning of word embeddings in two languages
 ### June 8, Chapter 12: 
 David B: Word embeddings: Bengio 2003, word2vec, and GloVe, plus the Devlin et al paper on translation.
 
-### June1:
+### June 1:
 Sam F: visualizing layers.
 
 ### May 25, Chapter 11: 
