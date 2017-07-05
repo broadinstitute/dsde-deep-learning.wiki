@@ -2,10 +2,13 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 
-### June 29, Chapter 13:
-David B: overview of a reasonable chunk of Chapter 13
+### July 6, Chapter 13:
+Sam F: Heuristics for better GANs and/or CNN + RNN caption generation
 
 ## Past
+
+### June 29, Chapter 13:
+David B: overview of a reasonable chunk of Chapter 13
 
 ### June 22, Chapter 12:
 Sam F: Gene2Vec
