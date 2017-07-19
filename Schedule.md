@@ -2,6 +2,11 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 
+### July 20, Chapter 14:
+Sam F: Autoencoders in Keras. Preludes to [Autoencoding Variational Bayes](https://arxiv.org/abs/1312.6114).
+
+## Past
+
 ### July 13, Chapter 14:
 David B: Self-supervised learning, a clever extension of the autoencoder concept:
 
@@ -9,10 +14,8 @@ David B: Self-supervised learning, a clever extension of the autoencoder concept
 * Wang and Gupta, "Unsupervised Learning of Visual Representations using Videos"
 * Noroozi and Favaro, "Unsupervised Learning of Visual Representations by Solving Jigsaw Puzzles"
 
-## Past
-
 ### July 6, Chapter 13:
-Sam F: Heuristics for better GANs and/or CNN + RNN caption generation
+Sam F: Generalizations of translation, bi-directional RNNs, Heuristics for better GANs and CNN + RNN caption generation.
 
 ### June 29, Chapter 13:
 David B: overview of a reasonable chunk of Chapter 13
