@@ -2,10 +2,18 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 
-### July 20, Chapter 14:
-Sam F: Autoencoders in Keras. Preludes to [Autoencoding Variational Bayes](https://arxiv.org/abs/1312.6114).
+### Aug 31, Chapter 20:
+
+Takuto: [Autoencoding Variational Bayes](https://arxiv.org/abs/1312.6114).
 
 ## Past
+
+### Aug 10, Chapter 18:
+
+David B: Undirected Models, Contrastive Divergence, restricted Boltzmann machines
+
+### July 20, Chapter 14:
+Sam F: Autoencoders in Keras. Preludes to [Autoencoding Variational Bayes](https://arxiv.org/abs/1312.6114).
 
 ### July 13, Chapter 14:
 David B: Self-supervised learning, a clever extension of the autoencoder concept:
