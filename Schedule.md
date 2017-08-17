@@ -6,6 +6,9 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 Takuto: [Autoencoding Variational Bayes](https://arxiv.org/abs/1312.6114).
 
+### Aug 17:
+Sam F: DNA Motifs, [Deep Bind](http://www.nature.com/nbt/journal/v33/n8/full/nbt.3300.html), etc
+
 ## Past
 
 ### Aug 10, Chapter 18:
