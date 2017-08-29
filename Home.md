@@ -20,6 +20,8 @@ Install all the packages you want! Press y at the prompts.
 
 `conda install keras`
 
+`conda install --override-channels -c conda-forge bzip2`
+
 `conda install -c bioconda pyvcf=0.6.8.dev0`
 
 `conda install -c bioconda pysam`
@@ -31,5 +33,3 @@ Install all the packages you want! Press y at the prompts.
 `conda install scikit-learn`
 
 `conda install -c conda-forge opencv`
-
-`conda install --override-channels -c conda-forge bzip2`
