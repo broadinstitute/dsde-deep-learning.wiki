@@ -31,3 +31,5 @@ Install all the packages you want! Press y at the prompts.
 `conda install scikit-learn`
 
 `conda install -c conda-forge opencv`
+
+`conda install --override-channels -c conda-forge bzip2`
