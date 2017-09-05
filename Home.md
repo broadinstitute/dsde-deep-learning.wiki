@@ -18,7 +18,7 @@ Enter your newly created environment (once you have your environment setup this 
 
 Install all the packages you want! Press y at the prompts.
 
-`conda install keras`
+`pip install keras`
 
 `conda install --override-channels -c conda-forge bzip2`
 
