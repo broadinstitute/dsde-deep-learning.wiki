@@ -18,7 +18,7 @@ Now install all the things!
 pip install --ignore-installed --upgrade https://storage.googleapis.com/tensorflow/linux/gpu/tensorflow_gpu-1.4.1-cp36-cp36m-linux_x86_64.whl
 pip install keras
 conda install -c bioconda pyvcf
-conda install -c bioconda pysam
+conda install pysam=0.10.0 -c bioconda
 conda install -c anaconda biopython
 conda install matplotlib
 conda install h5py
