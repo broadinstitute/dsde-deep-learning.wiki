@@ -10,12 +10,16 @@ Now create a virtual environment with conda (you can replace p2 with the name yo
 
 Enter your newly created environment (once you have your environment setup this is the only command you will need to get everything loaded):
 
-`source activate p3`
-`pip install --ignore-installed --upgrade https://storage.googleapis.com/tensorflow/linux/gpu/tensorflow_gpu-1.4.1-cp36-cp36m-linux_x86_64.whl`
-`pip install keras`
+```source activate p3
+pip install --ignore-installed --upgrade https://storage.googleapis.com/tensorflow/linux/gpu/tensorflow_gpu-1.4.1-cp36-cp36m-linux_x86_64.whl
+pip install keras```
+
 `conda install -c bioconda pyvcf`
+
 `conda install -c bioconda pysam`
+
 `conda install -c anaconda biopython`
+
 `conda install matplotlib`
 
 ### Setup keras with Anaconda Theano backend on GSA5 and Python 2.7
