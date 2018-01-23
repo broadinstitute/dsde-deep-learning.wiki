@@ -46,7 +46,7 @@ Install all the packages you want! Press y at the prompts.
 
 `conda install -c bioconda pyvcf=0.6.8.dev0`
 
-`conda install -c bioconda pysam`
+`conda install pysam=0.10.0 -c bioconda`
 
 `conda install -c anaconda biopython=1.68`
 
