@@ -21,6 +21,7 @@ conda install -c bioconda pyvcf
 conda install -c bioconda pysam
 conda install -c anaconda biopython
 conda install matplotlib
+conda install h5py
 ```
 
 ### Setup keras with Anaconda Theano backend on GSA5 and Python 2.7
