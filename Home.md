@@ -18,11 +18,14 @@ Install all the packages you want! Press y at the prompts.
 
 ```
 pip install keras
-conda install -c bioconda pyvcf
+pip install pyvcf
 pip install pysam
-conda install -c anaconda biopython=1.68`
+pip biopython
+pip install scikit-learn
+pip install theano
 conda install matplotlib
-conda install scikit-learn
+conda install pygpu
+conda install mkl-service
 ```
 
 ### Tensorflow with python3.6 will not work on GSA until BITs updates redhat.
