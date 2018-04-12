@@ -2,6 +2,14 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 
+### April 26:
+?????: Information bottleneck
+
+### April 19:
+Sam F: [Multi-Modal Learning](https://arxiv.org/pdf/1706.00932.pdf)
+
+
+## Past
 ### Aug 31, Chapter 20:
 
 Takuto: [Autoencoding Variational Bayes](https://arxiv.org/abs/1312.6114).
@@ -9,12 +17,8 @@ Takuto: [Autoencoding Variational Bayes](https://arxiv.org/abs/1312.6114).
 ### Aug 24:
 David B: Neural Autoregressive Distribution Estimator
 
-
-## Past
-
 ### Aug 17:
 Sam F: DNA Motifs, [Deep Bind](http://www.nature.com/nbt/journal/v33/n8/full/nbt.3300.html), etc
-
 
 ### Aug 10, Chapter 18:
 
