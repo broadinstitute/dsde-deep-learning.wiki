@@ -2,16 +2,18 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 
-### April 26:
+### May 3:
 ?????: Information bottleneck
+
+## Past
+
+### April 26:
+Sam F: GPU on google cloud
 
 ### April 19:
 Sam F: [Multi-Modal Learning](https://arxiv.org/pdf/1706.00932.pdf)
 
-
-## Past
 ### Aug 31, Chapter 20:
-
 Takuto: [Autoencoding Variational Bayes](https://arxiv.org/abs/1312.6114).
 
 ### Aug 24:
