@@ -2,8 +2,11 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 
+### May 10:
+Marton Kanasz-Nagy: Information bottleneck Part 2: [https://openreview.net/forum?id=ry_WPG-A-](https://openreview.net/forum?id=ry_WPG-A-)
+
 ### May 3:
-?????: Information bottleneck
+Ben Kaufman: Information bottleneck Part 1: [https://arxiv.org/abs/1503.02406](https://arxiv.org/abs/1503.02406)
 
 ## Past
 
