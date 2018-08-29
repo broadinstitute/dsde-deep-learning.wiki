@@ -2,13 +2,17 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 
+### September 6th
+Daniel Kunin: Autoencoders and SVD
+
+## Past
+
 ### May 10:
 Marton Kanasz-Nagy: Information bottleneck Part 2: [https://openreview.net/forum?id=ry_WPG-A-](https://openreview.net/forum?id=ry_WPG-A-)
 
 ### May 3:
 Ben Kaufman: Information bottleneck Part 1: [https://arxiv.org/abs/1503.02406](https://arxiv.org/abs/1503.02406)
 
-## Past
 
 ### April 26:
 Sam F: GPU on google cloud
