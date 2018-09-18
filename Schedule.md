@@ -1,11 +1,13 @@
 Volunteer by editing below.  Small contributions are highly encouraged, and don't take the topic of the week too seriously.
 
 ## Future
+### September 20th
+Sam F: GANs
 
+## Past
 ### September 6th
 Daniel Kunin: Autoencoders and SVD
 
-## Past
 
 ### May 10:
 Marton Kanasz-Nagy: Information bottleneck Part 2: [https://openreview.net/forum?id=ry_WPG-A-](https://openreview.net/forum?id=ry_WPG-A-)
