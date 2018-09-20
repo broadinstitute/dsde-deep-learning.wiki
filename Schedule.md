@@ -2,7 +2,7 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 ### September 20th
-Sam F: GANs
+Sam F: BQSR Models
 
 ## Past
 ### September 6th
