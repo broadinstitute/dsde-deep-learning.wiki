@@ -1,10 +1,29 @@
 Volunteer by editing below.  Small contributions are highly encouraged, and don't take the topic of the week too seriously.
 
 ## Future
+
+
+## Past
+### January 23rd
+Sam F: Deep Sets (https://arxiv.org/pdf/1703.06114.pdf)[https://arxiv.org/pdf/1703.06114.pdf]
+
+### January 9th
+Mehrtash B: Neural Ordinary Differential Equations (https://arxiv.org/pdf/1806.07366.pdf)[https://arxiv.org/pdf/1806.07366.pdf]
+
+### 2018
+
+### December 13th
+Sam F: Re-usable Holdout (http://science.sciencemag.org/content/sci/349/6248/636.full.pdf)[http://science.sciencemag.org/content/sci/349/6248/636.full.pdf]
+
+### November 15th
+Sam F:  Deformable Convolutions (https://arxiv.org/pdf/1703.06211v2.pdf)[https://arxiv.org/pdf/1703.06211v2.pdf]
+
+### November 1st
+Sam F: Multi-view pooling (https://arxiv.org/pdf/1505.00880.pdf)[https://arxiv.org/pdf/1505.00880.pdf]
+
 ### September 20th
 Sam F: BQSR Models
 
-## Past
 ### September 6th
 Daniel Kunin: Autoencoders and SVD
 
