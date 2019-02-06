@@ -5,7 +5,7 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Past
 ### January 23rd
-Sam F: Deep Sets (https://arxiv.org/pdf/1703.06114.pdf)[https://arxiv.org/pdf/1703.06114.pdf]
+Sam F: Deep Sets (https://arxiv.org/pdf/1703.06114.pdf)
 
 ### January 9th
 Mehrtash B: Neural Ordinary Differential Equations (https://arxiv.org/pdf/1806.07366.pdf)[https://arxiv.org/pdf/1806.07366.pdf]
