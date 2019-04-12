@@ -1,9 +1,30 @@
 Volunteer by editing below.  Small contributions are highly encouraged, and don't take the topic of the week too seriously.
 
 ## Future
-
+### May 2nd
+Joshua Batson
+ 
+### April 18th
+Sam F: Attention is all you need take 2?
 
 ## Past
+### April 4th
+Sam F: Cardiologist-Level Arrhythmia Detection with Convolutional Neural Networks https://arxiv.org/pdf/1707.01836.pdf
+The paper frames processing ECGs as a sequence to sequence learning problem. We will also discuss and demo several other ways to structure this problem including multi-task classification, waveform regression, and captioning.
+
+### March 21st
+Jon Bloom: Morse ensemble learning (Morsembling?): how the (trivial) topology of Euclidean space forces geometric relationships between the critical points of any "smooth" loss function on a deep neural network. Together with known probabilistic results, this gives a theoretical foundation for existing ensemble learning methods that in turn suggests new recursive algorithms that trade off between the quality and quantity of minima. I'm excited to have a conversation about why ensemble (and consensus) methods may be particularly useful when applying ML to biology.
+The Loss Surfaces of Multilayer Networks (2014)
+Loss Surfaces, Mode Connectivity, and Fast Ensembling of DNNs (NeurIPS 2018)
+Essentially No Barriers in Neural Network Energy Landscape (ICML 2018)
+Stochastic Gradient Descent Escapes Saddle Points Efficiently (2019)
+
+### March 7th
+Luca: Classifying and segmenting microscopy images with deep multiple instance learning (https://www.ncbi.nlm.nih.gov/pubmed/27307644)
+
+### February 7th
+Sam F: Bias in word embeddings (https://www.pnas.org/content/115/16/E3635) and one approach to combat it: Multiaccuracy: Black-Box Post-Processing for Fairness in Classification (https://arxiv.org/abs/1805.12317)
+
 ### January 23rd
 Sam F: Deep Sets (https://arxiv.org/pdf/1703.06114.pdf)
 
