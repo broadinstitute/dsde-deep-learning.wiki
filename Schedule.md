@@ -2,7 +2,7 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 ### May 2nd
-Joshua Batson
+Joshua Batson: Noise2Self: Blind Denoising by Self-Supervision https://arxiv.org/abs/1901.11365
  
 ### April 18th
 Sam F: Attention is all you need take 2?
