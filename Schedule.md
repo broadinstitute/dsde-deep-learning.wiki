@@ -1,13 +1,20 @@
 Volunteer by editing below.  Small contributions are highly encouraged, and don't take the topic of the week too seriously.
 
 ## Future
+
+## Past
+### May 17th
+Sam F: Attention is all you need
+Tracing the development in recurrent language models like "Neural Machine Translation by Jointly Learning to Align and Translate" https://arxiv.org/pdf/1409.0473.pdf
+It's standalone usage in "Attention Is All You Need" https://arxiv.org/pdf/1706.03762.pdf
+And recent applications augmenting convolutional nets: "Attention Augmented Convolutional Networks" https://arxiv.org/pdf/1904.09925.pdf
+
 ### May 2nd
 Joshua Batson: Noise2Self: Blind Denoising by Self-Supervision https://arxiv.org/abs/1901.11365
  
 ### April 18th
-Sam F: Attention is all you need take 2?
+Alessandro Achille: Critical Learning Periods in Deep Neural Networks. https://arxiv.org/pdf/1711.08856.pdf
 
-## Past
 ### April 4th
 Sam F: Cardiologist-Level Arrhythmia Detection with Convolutional Neural Networks https://arxiv.org/pdf/1707.01836.pdf
 The paper frames processing ECGs as a sequence to sequence learning problem. We will also discuss and demo several other ways to structure this problem including multi-task classification, waveform regression, and captioning.
