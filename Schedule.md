@@ -182,3 +182,8 @@ Sam F: Keras notebook on chromatin state prediction with a 1D convolutional net
 Mehrtash: universal approximation theorems
 
 Sam F: getting started with Keras
+
+### 2019
+
+### October 3 
+Remi M: Can CCLF predict *in vitro* tumor growth with ML?
