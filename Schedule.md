@@ -9,6 +9,10 @@ Remi M: Can CCLF predict *in vitro* tumor growth with ML?
 
 
 ## Past
+
+### September 4th
+Sam F: High-Fidelity Image Generation With Fewer Labels https://arxiv.org/pdf/1903.02271v1.pdf
+
 ### May 17th
 Sam F: Attention is all you need
 Tracing the development in recurrent language models like "Neural Machine Translation by Jointly Learning to Align and Translate" https://arxiv.org/pdf/1409.0473.pdf
