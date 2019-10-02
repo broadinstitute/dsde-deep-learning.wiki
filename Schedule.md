@@ -2,6 +2,12 @@ Volunteer by editing below.  Small contributions are highly encouraged, and don'
 
 ## Future
 
+### 2019
+
+### October 3 
+Remi M: Can CCLF predict *in vitro* tumor growth with ML?
+
+
 ## Past
 ### May 17th
 Sam F: Attention is all you need
@@ -182,8 +188,3 @@ Sam F: Keras notebook on chromatin state prediction with a 1D convolutional net
 Mehrtash: universal approximation theorems
 
 Sam F: getting started with Keras
-
-### 2019
-
-### October 3 
-Remi M: Can CCLF predict *in vitro* tumor growth with ML?
