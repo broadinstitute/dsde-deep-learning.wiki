@@ -13,6 +13,24 @@ Remi M: Can CCLF predict *in vitro* tumor growth with ML?
 ### September 4th
 Sam F: High-Fidelity Image Generation With Fewer Labels https://arxiv.org/pdf/1903.02271v1.pdf
 
+### August 22nd
+Sam F: Venture beyond Empirical Risk Minimization with Mixup a simple and effective data augmentation strategy : https://arxiv.org/abs/1710.09412
+
+### August 8th
+Sam F: pix2pix Image-to-Image Translation with Conditional Adversarial Networks. https://arxiv.org/pdf/1611.07004.pdf
+
+### July 25th
+Sam F: snorkeling for training data: Snorkel: Rapid Training Data Creation 
+https://arxiv.org/abs/1711.10160
+
+### June 27th
+Sam F: Interpretability Beyond Feature Attribution: Quantitative Testing with Concept Activation Vectors (TCAV) https://arxiv.org/pdf/1711.11279.pdf
+
+### May 30th  
+Sam F: "Deep-learning cardiac motion analysis for human survival prediction" a de-noising autoencoder which predicts survival from 4D cardiac MRIs
+https://www.nature.com/articles/s42256-019-0019-2
+
+
 ### May 17th
 Sam F: Attention is all you need
 Tracing the development in recurrent language models like "Neural Machine Translation by Jointly Learning to Align and Translate" https://arxiv.org/pdf/1409.0473.pdf
